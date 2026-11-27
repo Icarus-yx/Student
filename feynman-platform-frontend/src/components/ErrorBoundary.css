@@ -1,0 +1,65 @@
+/* 错误边界兜底面板
+   由 src/index.css 拆分而来（批次 24）。
+   注意：本文件内的规则顺序与原 index.css 保持一致，改动时不要打乱——
+   有些选择器在同一个文件里被多次覆盖，顺序即优先级。 */
+
+/* ===== 错误边界兜底面板（任何页面渲染出错时替代白屏） ===== */
+.error-panel {
+  border-left: 4px solid var(--danger);
+  max-width: 760px;
+  margin: 1.6rem auto;
+}
+
+.error-title {
+  color: var(--danger);
+  margin-bottom: 0.4rem;
+}
+
+.error-message {
+  color: var(--ink);
+  font-family: ui-monospace, Consolas, 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  word-break: break-all;
+}
+
+.error-details {
+  margin: 0.9rem 0 0.4rem;
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+}
+
+.error-details summary {
+  cursor: pointer;
+}
+
+.error-details pre {
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-inner);
+  padding: 0.6rem 0.8rem;
+  margin-top: 0.5rem;
+  overflow-x: auto;
+  font-size: 0.78rem;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}
+
+.error-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 0.8rem;
+}
+
+.error-actions a.btn {
+  text-decoration: none;
+  display: inline-block;
+}
+
+.error-hint {
+  color: var(--ink-muted);
+  font-size: 0.82rem;
+  margin-top: 0.7rem;
+}
+

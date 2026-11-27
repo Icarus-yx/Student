@@ -1,0 +1,114 @@
+/* 测评页（09 课）专属样式
+   从 styles/record-quiz-cards.css 迁过来：这些类只在 QuizPage 用，
+   和「复述页卡片」没有关系，放在通用文件里会让下一个改卡片的人误以为要一起改。 */
+
+.quiz-options {
+  display: flex;
+  gap: 0.6rem;
+  margin: 0.4rem 0 0.8rem;
+  flex-wrap: wrap;
+}
+
+.quiz-option-list {
+  margin: 0.8rem 0;
+}
+
+.quiz-option {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.quiz-textarea {
+  width: 100%;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-inner);
+  padding: 0.7rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  margin: 0.6rem 0;
+  resize: vertical;
+}
+
+.quiz-result-text {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.quiz-correct {
+  color: var(--status-mastered);
+}
+
+.quiz-wrong {
+  color: var(--danger);
+}
+
+/* ---- 出题设置：标签 + 胶囊，当前条件高亮（批次 30） ---- */
+.quiz-intro {
+  margin: 0.2rem 0 1rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+
+.quiz-setup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quiz-setup-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.quiz-setup-label {
+  width: 2.4rem;
+  flex: none;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  letter-spacing: 0.02em;
+}
+
+.quiz-chip {
+  height: 30px;
+  padding: 0 0.85rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.85rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+
+.quiz-chip:hover {
+  background: var(--surface-hover);
+  color: var(--ink);
+}
+
+.quiz-chip.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.quiz-chip:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* 还没出题时的空态：一块虚线区域，别留一大片白 */
+.quiz-empty {
+  margin-top: 1rem;
+  padding: 2.6rem 1rem;
+  border: 1px dashed var(--line-strong);
+  border-radius: var(--radius-card);
+  text-align: center;
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+}
